@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arcade Shooter Platformer (HTML5 Canvas)</title>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">Arcade Shooter Platformer</div>
+      <div class="hint">WASD/←→ · Space/↑ = Jump · J = Shoot · K = Dash · P = Pause</div>
+    </header>
+
+    <div class="game">
+      <canvas id="c" width="320" height="180"></canvas>
+      <div id="hud" class="hud" aria-live="polite"></div>
+      <div id="game-options" class="options-panel" aria-label="Opciones de audio">
+        <span>SFX</span>
+        <input type="range" id="sfx-slider" min="0" max="100" value="100" title="Volumen efectos">
+        <span>Music</span>
+        <input type="range" id="music-slider" min="0" max="100" value="70" title="Volumen música">
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>Built by Cristian Alvarez</span>
+      <span class="sep">•</span>
+      <a href="#" id="btn-restart">Restart</a>
+      <span class="sep">•</span>
+      <a href="#" id="btn-mute">Mute</a>
+    </footer>
+  </div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
