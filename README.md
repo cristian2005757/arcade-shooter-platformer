@@ -8,7 +8,7 @@ Juego 2D estilo arcade/plataformas desarrollado con **HTML5 Canvas + JavaScript 
 
 ## 🎮 Demo
 
-> [Pega aquí tu link de Vercel, Netlify o GitHub Pages]
+**[Jugar ahora →](https://arcade-shooter-platformer-rhjlf4faz.vercel.app)**
 
 ---
 
